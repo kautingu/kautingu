@@ -1,18 +1,8 @@
-
-<a href="https://github.com/kautingu">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-
 <div align="center">
-
-  <img src="assets/portrait.png"
-       width="180"
-       style="border-radius:50%;"
+  <img src="./assets/banner.png"
+       width="100%"
        alt="Kautingu Bernard Mukanda"/>
-
-## Hi there 👋
-
+</div>
 
 
   <h2>Kautingu Bernard Mukanda</h2>
