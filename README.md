@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+<div align="center">
+  <img src="assets/banner.png"
+       width="100%"
+       alt="Kautingu Bernard Mukanda - Developer Portfolio">
+</div>
+
 <!--
 **kautingu/kautingu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
