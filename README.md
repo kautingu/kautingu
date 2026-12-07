@@ -6,11 +6,19 @@
 
 <!-- ================= COVER SECTION ================= -->
 
-<div align="center">
 
-  <img src="./assets/banner.png"
+<div align="center">
+  <img src="./banner.png.png"
        width="100%"
-       alt="Kautingu Bernard Mukanda - Professional Portfolio"/>
+       alt="Kautingu Bernard Mukanda - Developer Portfolio"/>
+</div>
+
+<div align="center">
+  <img src="./portrait.png.jpg"
+       width="180"
+       alt="Kautingu Bernard Mukanda"/>
+</div>
+
 
   <br/><br/>
 
