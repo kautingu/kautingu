@@ -1,9 +1,35 @@
-## Hi there 👋
+
+<a href="https://github.com/kautingu">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 
 <div align="center">
-  <img src="assets/banner.png"
-       width="100%"
-       alt="Kautingu Bernard Mukanda - Developer Portfolio">
+
+  <img src="assets/portrait.png"
+       width="180"
+       style="border-radius:50%;"
+       alt="Kautingu Bernard Mukanda"/>
+
+## Hi there 👋
+
+
+
+  <h2>Kautingu Bernard Mukanda</h2>
+
+  <p>
+    <strong>Software Developer | Web Developer</strong>
+  </p>
+
+  <p>
+    AI-Assisted Development · Creative Writing · Technology Innovation
+  </p>
+
+  <p>
+    Building ideas into technology.
+    Turning creativity into meaningful experiences.
+  </p>
+
 </div>
 
 <!--
